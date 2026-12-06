@@ -27,3 +27,13 @@ source .venv/bin/activate
 python -m pip install pygame
 python pygamesteel_fixed.py
 ```
+
+## Обвязка
+
+В корне: `LICENSE` (MIT, 2026, Крутов Алексей), `NOTICE`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`.
+
+## Проверка
+
+```bash
+python3 -m py_compile pygamesteel_fixed.py
+```
